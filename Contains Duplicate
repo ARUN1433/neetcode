@@ -1,0 +1,19 @@
+SOLVED NEETCODE PROBLEM : Contains Duplicate
+CODE : 
+       class Solution {
+    public boolean hasDuplicate(int[] nums) {
+        int a[]=new int[nums.length];
+        for(int i=0;i<nums.length;i++){
+            a[i]=nums[i];
+        }
+        Set<Integer> set=new TreeSet<>();
+        for(int i:nums){
+            set.add(i);
+        }int b=a.length;
+        int c=set.size();
+        if (b != c) {
+            return true;
+        }
+        return false;
+    }
+}
